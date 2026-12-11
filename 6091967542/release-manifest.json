@@ -1,0 +1,99 @@
+{
+  "release": "f693100c36887c81",
+  "number": 6091967542,
+  "previous": "6icp4qCOiDqrGNriFxXACFfKJmbQE1aGjRbG6k91TgusqYE0Au3__gwWpKBM6NYfpOj4tvM4n8n-SGYj6hQy_A",
+  "files": [
+    {
+      "path": "apple-touch-icon.png",
+      "sha256": "b363bb6766b20228a430b65f53a46b0677cd06557d5adf08a419f6490113ef06",
+      "bytes": 49554
+    },
+    {
+      "path": "assets/account-worker-DbNsjCKP.js",
+      "sha256": "7fcb3fb89646ee920e091e384842216fe2be7167b60694ce2c7d2a17b0b07afe",
+      "bytes": 522732
+    },
+    {
+      "path": "assets/decompress-W8FIgzvw.js",
+      "sha256": "aa3484131233bd75fd62b469880eae62ba77273a32da9cac18501dcf62865e0e",
+      "bytes": 151
+    },
+    {
+      "path": "assets/dist-B7rG4it5.js",
+      "sha256": "b924f87b51dd3fdcbbd7a945bb3c6df141d77730f83552d457fa2b685c39d051",
+      "bytes": 46803
+    },
+    {
+      "path": "assets/dist-CIrhS16d.js",
+      "sha256": "f54c974c5dddbff7bfd7d0b8628366593a7fde4e48a249e428d3c435a25ee2cf",
+      "bytes": 431553
+    },
+    {
+      "path": "assets/dist-DUoORJZU.js",
+      "sha256": "79a37f69d4baf1a6deb84d6c7b102708a53badfe4b8b28949e9c4aed32d70f3f",
+      "bytes": 1200503
+    },
+    {
+      "path": "assets/index-DDCNWHv8.js",
+      "sha256": "0e00ba0cf0031bb95a5b05adbbaefa98be4564d13bd282452e5baa5a91fbc109",
+      "bytes": 623464
+    },
+    {
+      "path": "assets/index-DZyuZayX.css",
+      "sha256": "df29fd3a07060ad252d0fc5b12a000b65e71b57df35d3714bf9bd18d1fbd51f0",
+      "bytes": 32233
+    },
+    {
+      "path": "assets/navigation-CHVBQnOl.js",
+      "sha256": "bd65e297602515c090971c0ceb383843c3547679a7f7563e05e55b3488ab1aea",
+      "bytes": 688766
+    },
+    {
+      "path": "assets/public-Cp3oEwet.js",
+      "sha256": "289df1bdea9971ddaadf6242e6df880a6be2bb112f5e9b366a58ad4c3a64a40c",
+      "bytes": 4573
+    },
+    {
+      "path": "assets/public-S66A_Wnc.css",
+      "sha256": "ff86b66bd4ce8e86d6ea673313c75650ef534d7494def7a9c894f16bb5c3461a",
+      "bytes": 4867
+    },
+    {
+      "path": "assets/rolldown-runtime-DN1TCW_I.js",
+      "sha256": "28ef31b01085d48539eaa460104e6cdeb379f1ff2fb3f66ee3c2bc3e7cbd0409",
+      "bytes": 96
+    },
+    {
+      "path": "favicon.ico",
+      "sha256": "0f16b81f73f954aa1ae2b4e796b07b35d9412e27fff9cc62f9ea2ce57537f051",
+      "bytes": 15086
+    },
+    {
+      "path": "index.html",
+      "sha256": "6068e2af5d1f8704ca0c221ef276c47f156390e969264364077f8283f7aa837e",
+      "bytes": 1201
+    },
+    {
+      "path": "p/index.html",
+      "sha256": "19877173cffb19988f1dac4d7ffdc04bbdc21e8553bd84449c0142665643da93",
+      "bytes": 1293
+    },
+    {
+      "path": "sw.js",
+      "sha256": "2226f3263dc5707950e5d6f2e72b20a80dce581cef1fa6123b8e7dce13f613b9",
+      "bytes": 69343
+    }
+  ],
+  "agent": [
+    {
+      "path": "agent/index.html",
+      "sha256": "0b981d50340e0cb65893b3dabf7725b9870bb03b9d837f0d1fd3f2b1dbea6617",
+      "bytes": 923
+    },
+    {
+      "path": "agent/securelynoted-agent.mjs",
+      "sha256": "a329f92969f26cb43ac16df6704cdb0c5d2d77a1c0eb441393f25de112d0bd63",
+      "bytes": 853691
+    }
+  ]
+}
