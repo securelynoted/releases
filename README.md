@@ -29,3 +29,5 @@ says so. Releases before it aren't here. A number here may never have gone
 live, when a deploy stopped after adding it; it isn't used again.
 
 The code that verifies a release isn't published yet.
+
+© 2026 Cool Cat Ventures LLC. All rights reserved.
