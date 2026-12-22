@@ -1,0 +1,139 @@
+{
+  "release": "154b4a461b7232e6",
+  "number": 6092892827,
+  "previous": "e9MDZcCYS0bB0e-wVwQpL-V6ffYnVWuXxUGEAM00lpNRg6vs2RCLjC_xKOaszKQ_pGbiiJsDQ5767rQJnH21xA",
+  "files": [
+    {
+      "path": "apple-touch-icon.png",
+      "sha256": "b363bb6766b20228a430b65f53a46b0677cd06557d5adf08a419f6490113ef06",
+      "bytes": 49554
+    },
+    {
+      "path": "assets/account-worker-zkW0asHu.js",
+      "sha256": "b63a82e2655f2c2050179c495c474e19dfd5d89a816098f7d94a12ffb7f16286",
+      "bytes": 524451
+    },
+    {
+      "path": "assets/decompress-W8FIgzvw.js",
+      "sha256": "aa3484131233bd75fd62b469880eae62ba77273a32da9cac18501dcf62865e0e",
+      "bytes": 151
+    },
+    {
+      "path": "assets/dist-B7rG4it5.js",
+      "sha256": "b924f87b51dd3fdcbbd7a945bb3c6df141d77730f83552d457fa2b685c39d051",
+      "bytes": 46803
+    },
+    {
+      "path": "assets/dist-CIrhS16d.js",
+      "sha256": "f54c974c5dddbff7bfd7d0b8628366593a7fde4e48a249e428d3c435a25ee2cf",
+      "bytes": 431553
+    },
+    {
+      "path": "assets/dist-DUoORJZU.js",
+      "sha256": "79a37f69d4baf1a6deb84d6c7b102708a53badfe4b8b28949e9c4aed32d70f3f",
+      "bytes": 1200503
+    },
+    {
+      "path": "assets/index-Cxxosabj.js",
+      "sha256": "c4a116f1f41feda7a45eabaa898418b0f395a2e60e39239743727e7125014a6c",
+      "bytes": 635888
+    },
+    {
+      "path": "assets/index-DQF8bQDw.css",
+      "sha256": "1371dfa25789ae15b264a0279a21817359b1f772f15f3fd58e6ce06cd40842d2",
+      "bytes": 37068
+    },
+    {
+      "path": "assets/public-BNzIY6-C.js",
+      "sha256": "87915ce6684885a5bebe908ec65bc8d92d0777ada93b14588d7cea891ae113af",
+      "bytes": 6219
+    },
+    {
+      "path": "assets/public-CkG3Ayjc.css",
+      "sha256": "3ed7405687766e976464bdf28001142c23ad4bf1a6126bf5b868f82bb4feffe1",
+      "bytes": 7635
+    },
+    {
+      "path": "assets/rolldown-runtime-DN1TCW_I.js",
+      "sha256": "28ef31b01085d48539eaa460104e6cdeb379f1ff2fb3f66ee3c2bc3e7cbd0409",
+      "bytes": 96
+    },
+    {
+      "path": "assets/site-BqxAes-k.css",
+      "sha256": "2c8c231b758335a292b1c55e9063c7a62170aed4fb6c304438926e1f8a6e3671",
+      "bytes": 15198
+    },
+    {
+      "path": "assets/wordmark-DbUS0G38.js",
+      "sha256": "8cc0a01cdb73d99c8f8d2e86ed45b0d4ef1d640ef2f38ba2b7f4b87521f0520d",
+      "bytes": 713458
+    },
+    {
+      "path": "delete-account/index.html",
+      "sha256": "413f5ec7671da8a46302c1a05bea45ab355a7f60d5e9a3ee97b9cfd590354f8f",
+      "bytes": 20258
+    },
+    {
+      "path": "developer/index.html",
+      "sha256": "1e42a505847621c2c9aab449ed435e3b66d459bb8d7d9cfce5614359a57fd0f4",
+      "bytes": 20472
+    },
+    {
+      "path": "favicon.ico",
+      "sha256": "0f16b81f73f954aa1ae2b4e796b07b35d9412e27fff9cc62f9ea2ce57537f051",
+      "bytes": 15086
+    },
+    {
+      "path": "front.js",
+      "sha256": "485b689b58956978f06438d9aa11f9294fa5d52266c66251f904fbebf085d5b5",
+      "bytes": 920
+    },
+    {
+      "path": "index.html",
+      "sha256": "262e89debf4c96ad541ead05afcd82eeabbee1bf301a0ba8b9c7e699ba816ac4",
+      "bytes": 40274
+    },
+    {
+      "path": "p/index.html",
+      "sha256": "c6b59d6b85fb52ef33d09cd559748448a77df91f6b2256d4621e6fb0d0018a18",
+      "bytes": 1272
+    },
+    {
+      "path": "privacy/index.html",
+      "sha256": "c8ce274604fc2ef5a9dd8e90193f69b0c17ff8d46a4262310fbc15aec135c2b9",
+      "bytes": 22627
+    },
+    {
+      "path": "security/index.html",
+      "sha256": "dc86bb17c74a308c934139d7f0e3d913d0ecb47fa99703d558c74ecc9a0db43d",
+      "bytes": 28232
+    },
+    {
+      "path": "support/index.html",
+      "sha256": "44ff9198aadd800ce2f910c7854b03a2dae839c9f82b84eaff558f1204770240",
+      "bytes": 19771
+    },
+    {
+      "path": "terms/index.html",
+      "sha256": "13c24a29967b4f6c9a4541a1f1a3a9ea2d58cb861f311768bd8be0702a639508",
+      "bytes": 22375
+    },
+    {
+      "path": "sw.js",
+      "sha256": "6117c0b215bf35596c51de75932a78edcc421420d72661cd3385db821f33c3ec",
+      "bytes": 69343
+    }
+  ],
+  "agent": [
+    {
+      "path": "agent/index.html",
+      "sha256": "fd3726c50ba94a882a15b8e2735a7927f2793b4b7569a49329dffd139102ebbb",
+      "bytes": 1004
+    },
+    {
+      "path": "agent/securelynoted-agent.mjs",
+      "sha256": "374e20b1b7089ae4281898e783b28f6768a003d60e38b6ba9b79ee99840f17c3",
+      "bytes": 863874
+    }
+  ]
+}
